@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roast &amp; Craft — Specialty Coffee &amp; Bakery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">
+        <span class="logo-dot"></span>
+        Roast<span>&amp;</span>Craft
+      </a>
+
+      <nav class="nav-links">
+        <a href="#menu">Menu</a>
+        <a href="#story">Our Roasts</a>
+        <a href="#visit">Visit Us</a>
+      </nav>
+
+      <button id="open-cart-btn" class="btn btn-primary cart-trigger">
+        <span>Order Bag</span>
+        <span id="cart-count" class="badge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section (With Hero Image Kept) -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="pill-tag">Small-Batch Roasted Daily</span>
+        <h1>Crafted for your <span>morning ritual.</span></h1>
+        <p>
+          Single-origin espresso, slow-steeped cold brews, and warm house-baked pastries prepared fresh every morning. Order ahead for pickup.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">Explore Menu</a>
+          <a href="#visit" class="btn btn-secondary">Find a Location</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <img 
+          src="cortado.png" 
+          alt="Honey Oat Cortado Latte Art" 
+        />
+        <div class="hero-card-footer">
+          <div>
+            <span class="barista-label">Barista Pick</span>
+            <p class="barista-drink">Honey Oat Cortado</p>
+          </div>
+          <span class="price-highlight">$4.75</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section (Populated via script.js without images) -->
+  <section id="menu" class="container section-padding">
+    <div class="menu-header">
+      <div>
+        <h2>Cafe Menu</h2>
+        <p class="subtitle">Filter by drink style or fresh bakery items and add straight to your bag.</p>
+      </div>
+
+      <div id="menu-filters" class="filter-group">
+        <button data-category="all" class="filter-btn active">All Items</button>
+        <button data-category="hot" class="filter-btn">Hot Espresso</button>
+        <button data-category="cold" class="filter-btn">Iced &amp; Cold Brew</button>
+        <button data-category="bakery" class="filter-btn">Fresh Bakery</button>
+      </div>
+    </div>
+
+    <div id="menu-grid" class="menu-grid"></div>
+  </section>
+
+  <!-- Story / Highlights -->
+  <section id="story" class="story-section">
+    <center>
+        <h2 style="color: #F59E0B;">Our Roasts</h2>
+    </center>
+    <br>
+    <div class="container story-grid">
+      <div class="story-card">
+        <span class="step-num">01.</span>
+        <h3>Direct-Trade Beans</h3>
+        <p>Sourced ethically from high-altitude farms in Ethiopia, Colombia, and Guatemala.</p>
+      </div>
+      <div class="story-card">
+        <span class="step-num">02.</span>
+        <h3>18-Hour Cold Steep</h3>
+        <p>Brewed low and slow in small batches for zero bitterness and natural chocolate notes.</p>
+      </div>
+      <div class="story-card">
+        <span class="step-num">03.</span>
+        <h3>Baked at 5 AM</h3>
+        <p>Laminated butter croissants and sourdough loaves pulled from the oven before doors open.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visit Section -->
+  <section id="visit" class="container visit-section">
+    <div class="visit-box">
+      <h2>Drop By the Roastery</h2>
+      <p>Open Daily: 7:00 AM – 8:00 PM &bull; 240 Artisan Lane</p>
+      <a href="#menu" class="btn btn-primary">Start a Pickup Order</a>
+    </div>
+  </section>
+
+  <!-- Slide-Out Shopping Cart Drawer -->
+  <div id="cart-drawer" class="cart-drawer hidden">
+    <div id="cart-backdrop" class="cart-backdrop"></div>
+    <div class="cart-panel">
+      <div class="cart-top">
+        <div class="cart-header">
+          <h3>Your Order Bag</h3>
+          <button id="close-cart-btn" class="close-btn" aria-label="Close cart">&times;</button>
+        </div>
+        <div id="cart-items" class="cart-items"></div>
+      </div>
+
+      <div class="cart-footer">
+        <div class="cart-total-row">
+          <span>Total</span>
+          <span id="cart-total">$0.00</span>
+        </div>
+        <button id="checkout-btn" class="btn btn-primary btn-full">Place Pickup Order</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden">Added to your bag!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
